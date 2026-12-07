@@ -1,0 +1,19 @@
+
+{
+  "id": "/sishair-imagens/",
+  "name": "Agenda Web",
+  "short_name": "Agenda Web",
+  "description": "Sistema de agendamentos",
+  "start_url": "/sishair-imagens/",
+  "scope": "/sishair-imagens/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#263b5e",
+  "icons": [
+    {
+      "src": "favicon_64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ]
+}
